@@ -4,15 +4,12 @@ An unofficial VR conversion for **Shadow Man Remastered**.
 
 ## Features
 
-- Stereoscopic VR rendering and 6DoF head tracking
+- Full stereoscopic VR
+- 6DoF head tracking
 - Motion controller support
-- VR weapon handling and aiming
-- Virtual hands with weapon-specific finger poses
-- VR HUD and weapon selection
-- Configurable crosshairs
-- Spatial audio support
-- World-anchored console
-- In-game VR settings (F2)
+- VR hands and weapon handling
+- VR-adapted user interface
+- In-game VR settings
 
 ## Requirements
 
