@@ -1,5 +1,5 @@
 # Shadow Man Remastered VR
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/731d02ea-4d97-4bf9-b086-ffbd8a0053a3" />
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/e4a9c843-0944-4e51-aaab-48a7f739b32a" />
 
 An unofficial VR conversion for **Shadow Man Remastered**.
 
